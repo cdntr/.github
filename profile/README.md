@@ -22,6 +22,7 @@ processing option, and a data processing agreement on request.
 | [chat-app-s3-demo](https://github.com/cdntr/chat-app-s3-demo) | Real-time chat: Socket.io on Managed Container Apps, messages in Postgres, attachments in S3 via presigned URLs ([guide](https://cdn.com.tr/en/learn/chat-app-with-object-storage), [video](https://youtu.be/qBFssTANINU)) |
 | [wordpress-cdnctl-example](https://github.com/cdntr/wordpress-cdnctl-example) | WordPress on CDNTR: edge cache, and precise cache purge from a laptop or CI with cdnctl ([guide](https://cdn.com.tr/en/learn/wordpress-cdn-setup)) |
 | [static-site-push-cdn-example](https://github.com/cdntr/static-site-push-cdn-example) | A static site on push CDN with no origin server: build, `cdnctl sync`, purge the HTML, plus an S3 bucket variant ([guide](https://cdn.com.tr/en/learn/cdn-file-storage)) |
+| [image-optimization-example](https://github.com/cdntr/image-optimization-example) | Edge image optimization: AVIF and WebP from the same URL, `?w=`/`?h=` resizing, and a script that compares the bytes each browser gets ([guide](https://cdn.com.tr/en/help/cache-security-purge/image-optimization)) |
 
 ## Learn more
 
